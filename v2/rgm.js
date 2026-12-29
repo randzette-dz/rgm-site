@@ -16,9 +16,21 @@
     var c = document.querySelector('link[rel="canonical"]'); if (c) c.setAttribute('href', location.origin + '/' + (h === 'centre' ? '' : '?p=' + h));
   }
   if (QUERY) ROOT.querySelectorAll('a[href^="#"]').forEach(function (a) { var h = a.getAttribute('href').slice(1); if (PAGES.indexOf(h) >= 0) { a.dataset.go = h; a.setAttribute('href', addr(h)); } });
+  /* only the page you are on stays in the document, so Google reads one page per address; the others wait in memory */
+  var SHEETS = Array.prototype.slice.call(ROOT.querySelectorAll('.page')), SPOT = document.createComment('page');
+  SHEETS[0].parentNode.insertBefore(SPOT, SHEETS[0]);
+  function byId(id) {
+    var el = document.getElementById(id);
+    for (var i = 0; !el && i < SHEETS.length; i++) el = SHEETS[i].querySelector('#' + id);
+    return el;
+  }
   function route() {
     var h = cur();
-    ROOT.querySelectorAll('.page').forEach(function (p) { p.hidden = p.dataset.page !== h; });
+    SHEETS.forEach(function (p) {
+      p.hidden = p.dataset.page !== h;
+      if (p.hidden) { if (p.parentNode) p.parentNode.removeChild(p); }
+      else if (!p.parentNode) SPOT.parentNode.insertBefore(p, SPOT);
+    });
     ROOT.classList.toggle('at-centre', h === 'centre');
     ROOT.classList.remove('entered'); if (h === 'centre') { void ROOT.offsetWidth; ROOT.classList.add('entered'); }
     window.scrollTo(0, 0); meta(h);
@@ -85,12 +97,12 @@
   var PKG = { logo: 'pkg-logo', identity: 'pkg-identity', refresh: 'pkg-refresh' };
   ROOT.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('[data-pkg]'); if (!a) return;
-    var p = document.getElementById(PKG[a.dataset.pkg]); if (p) p.checked = true;
+    var p = byId(PKG[a.dataset.pkg]); if (p) p.checked = true;
   }, true);
-  var form = document.getElementById('order'), note = document.getElementById('send-note'), sendBtn = document.getElementById('send');
-  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
-  function show(id, on) { var el = document.getElementById(id); if (el) el.hidden = !on; }
-  ['f-email', 'f-msg'].forEach(function (id) { document.getElementById(id).addEventListener('input', function () { show('err-' + id.slice(2), false); }); });
+  var form = byId('order'), note = byId('send-note'), sendBtn = byId('send');
+  function val(id) { var el = byId(id); return el ? el.value.trim() : ''; }
+  function show(id, on) { var el = byId(id); if (el) el.hidden = !on; }
+  ['f-email', 'f-msg'].forEach(function (id) { byId(id).addEventListener('input', function () { show('err-' + id.slice(2), false); }); });
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     var email = val('f-email'), msg = val('f-msg'), bad = false;
@@ -104,7 +116,7 @@
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
       .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed'); }); })
       .then(function () {
-        document.getElementById('s-name').textContent = val('f-name') ? ', ' + val('f-name').split(' ')[0] : '';
+        byId('s-name').textContent = val('f-name') ? ', ' + val('f-name').split(' ')[0] : '';
         form.hidden = true; show('sent', true);
       })
       .catch(function () {
@@ -112,15 +124,15 @@
       })
       .then(function () { sendBtn.disabled = false; sendBtn.textContent = 'Send message'; });
   });
-  document.getElementById('again').addEventListener('click', function () { form.reset(); form.hidden = false; show('sent', false); note.textContent = 'I reply within one working day.'; });
-  ROOT.querySelectorAll('.copy').forEach(function (btn) {
+  byId('again').addEventListener('click', function () { form.reset(); form.hidden = false; show('sent', false); note.textContent = 'I reply within one working day.'; });
+  SHEETS.forEach(function (p) { p.querySelectorAll('.copy').forEach(function (btn) {
     btn.addEventListener('click', function () {
-      var el = document.getElementById(btn.dataset.copy), label = btn.textContent;
+      var el = byId(btn.dataset.copy), label = btn.textContent;
       var done = function () { btn.textContent = 'Copied'; setTimeout(function () { btn.textContent = label; }, 1600); };
       var fallback = function () { var r = document.createRange(); r.selectNodeContents(el); var s = window.getSelection(); s.removeAllRanges(); s.addRange(r); };
       try { navigator.clipboard.writeText(el.textContent.trim()).then(done, fallback); } catch (e) { fallback(); }
     });
-  });
+  }); });
 })();
 
 })();
