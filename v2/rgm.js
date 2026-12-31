@@ -230,22 +230,31 @@
     }
     requestAnimationFrame(tick);
   })();
-  /* Koubaba: consonants first, then each small mark and its Latin vowel arrive together */
+  /* Koubaba: consonants first, then each small mark and its Latin vowel arrive together.
+     It plays by itself when the logo is in view, so it never stops halfway, and is ready again once the logo has left the screen. */
   (function () {
-    var box = ROOT.querySelector('.kb-sound'); if (!box || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var co = Array.prototype.slice.call(box.querySelectorAll('.co')), vo = Array.prototype.slice.call(box.querySelectorAll('.vo'));
-    function c01(x) { return Math.max(0, Math.min(1, x)); }
-    function tick() {
-      requestAnimationFrame(tick);
-      var b = box.getBoundingClientRect(), v = window.innerHeight; if (!b.width || b.bottom < -80 || b.top > v + 80) return;
-      var q = c01(((v - b.top) / (v + b.height) - .1) / .37);
-      co.forEach(function (e, i) { var p = c01((q - i * .1) / .16); e.style.opacity = p.toFixed(2); });
+    var box = ROOT.querySelector('.kb-sound'); if (!box || !window.IntersectionObserver || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var co = Array.prototype.slice.call(box.querySelectorAll('.co')), vo = Array.prototype.slice.call(box.querySelectorAll('.vo')), run = 0, done = false, TIME = 2800;
+    function part(t, from, len) { return Math.max(0, Math.min(1, (t - from) / len)); }
+    function soft(x) { return .5 - Math.cos(Math.PI * x) / 2; }
+    function out(x) { return 1 - Math.pow(1 - x, 4); }
+    function draw(t) {
+      co.forEach(function (e, i) { e.style.opacity = soft(part(t, .02 + i * .09, .28)).toFixed(3); });
       vo.forEach(function (e, i) {
-        var p = c01((q - .42 - i * .15) / .2), s = 1 - Math.pow(1 - p, 3); e.style.opacity = Math.min(1, p * 3).toFixed(2);
-        e.firstChild.setAttribute('transform', 'translate(0 ' + (-(1 - s) * 60).toFixed(1) + ')'); e.lastChild.setAttribute('transform', 'translate(0 ' + ((1 - s) * 40).toFixed(1) + ')');
+        var from = .44 + i * .11, s = out(part(t, from, .34)); e.style.opacity = soft(part(t, from, .2)).toFixed(3);
+        e.firstChild.setAttribute('transform', 'translate(0 ' + (-(1 - s) * 46).toFixed(2) + ')'); e.lastChild.setAttribute('transform', 'translate(0 ' + ((1 - s) * 34).toFixed(2) + ')');
       });
     }
-    requestAnimationFrame(tick);
+    function play() {
+      var id = ++run, t0 = 0; done = true;
+      requestAnimationFrame(function step(now) { if (id !== run) return; t0 = t0 || now; var t = Math.min(1, (now - t0) / TIME); draw(t); if (t < 1) requestAnimationFrame(step); });
+    }
+    draw(0);
+    new IntersectionObserver(function (es) {
+      var e = es[es.length - 1];
+      if (!e.isIntersecting) { run++; done = false; draw(0); }
+      else if (!done && (e.intersectionRatio > .45 || e.intersectionRect.height > window.innerHeight * .4)) play();
+    }, { threshold: [0, .1, .2, .3, .4, .5, .6, .7, .8] }).observe(box);
   })();
   /* Work page: one band is open at a time. All bands together never change height, so the page does not jump. */
   (function () {
