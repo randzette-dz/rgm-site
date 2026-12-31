@@ -232,6 +232,17 @@
     }
     requestAnimationFrame(tick);
   })();
+  /* Work page: one band is open at a time. All bands together never change height, so the page does not jump. */
+  (function () {
+    var box = ROOT.querySelector('.bands'); if (!box) return;
+    var it = Array.prototype.slice.call(box.children), now = 0, mouse = false;
+    function on(i) { i = Math.max(0, Math.min(it.length - 1, i)); if (i === now) return; now = i; it.forEach(function (e, k) { e.classList.toggle('on', k === i); }); }
+    function at(y) { var b = box.getBoundingClientRect(); return b.height ? Math.floor((y - b.top) / b.height * it.length) : 0; }
+    box.addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse') { mouse = true; on(at(e.clientY)); } });
+    box.addEventListener('pointerleave', function () { mouse = false; });
+    it.forEach(function (e, i) { e.firstChild.addEventListener('focus', function () { if (e.firstChild.matches(':focus-visible')) on(i); }); });
+    window.addEventListener('scroll', function () { if (mouse) return; var b = box.getBoundingClientRect(); if (!b.height || b.bottom < 0 || b.top > window.innerHeight) return; on(at(window.innerHeight * .56)); }, { passive: true });
+  })();
   route();
 
   /* message form: posts to Web3Forms, which emails the message to Randa's Gmail. The access key is public by design. */
