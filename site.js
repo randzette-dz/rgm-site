@@ -111,6 +111,127 @@
     }
     requestAnimationFrame(frame);
   })();
+  /* home projects: two rows slide sideways, in opposite directions, while you scroll */
+  (function () {
+    var box = ROOT.querySelector('.show'); if (!box) return;
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)'); if (still.matches) { box.classList.add('still'); return; }
+    var rows = Array.prototype.slice.call(box.querySelectorAll('.row')), x = [], last = 0, drag = rows.map(function () { return 0; });
+    function edge() { return window.innerWidth < 760 ? 20 : 40; }
+    /* fingers can also push a row sideways */
+    rows.forEach(function (el, i) {
+      var px = null;
+      el.addEventListener('touchstart', function (e) { px = e.touches[0].clientX; }, { passive: true });
+      el.addEventListener('touchmove', function (e) { if (px === null) return; var n = e.touches[0].clientX; drag[i] += n - px; px = n; }, { passive: true });
+      el.addEventListener('touchend', function () { px = null; });
+    });
+    function move(ts) {
+      requestAnimationFrame(move);
+      var dt = Math.min(ts - last, 100), vh = window.innerHeight; last = ts;
+      if (!box.offsetParent && !box.offsetWidth) return;
+      var r = box.getBoundingClientRect(); if (r.bottom < -200 || r.top > vh + 200) return;
+      /* each row passes by completely while it is on the screen, so every project is seen */
+      var y = window.scrollY, end = document.documentElement.scrollHeight - vh, ease = 1 - Math.exp(-dt / 130);
+      rows.forEach(function (el, i) {
+        var q = el.getBoundingClientRect(), t = q.top + y, from = t - vh + q.height * .55, to = Math.min(t - 60, end - 8);
+        var goal = Math.max(0, Math.min(1, (y - from) / Math.max(1, to - from))); x[i] = x[i] === undefined ? goal : x[i] + (goal - x[i]) * ease;
+        var room = window.innerWidth - el.scrollWidth - 2 * edge(), at = (i ? 1 - x[i] : x[i]) * room + edge();
+        drag[i] = Math.max(room + edge() - at, Math.min(edge() - at, drag[i])); el.style.transform = 'translate3d(' + (at + drag[i]).toFixed(1) + 'px,0,0)';
+      });
+    }
+    requestAnimationFrame(move);
+  })();
+  /* project pages: guideline pages slide, website screens drift, the string draws itself, all while you scroll */
+  (function () {
+    var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    var sl = Array.prototype.slice.call(ROOT.querySelectorAll('.cs-slide')), ri = Array.prototype.slice.call(ROOT.querySelectorAll('[data-rise]')), st = Array.prototype.slice.call(ROOT.querySelectorAll('.cs-string path'));
+    var gb = ROOT.querySelector('.cs-bars'), gi = gb && gb.firstElementChild, gs = gb ? Array.prototype.slice.call(gb.querySelectorAll('.gbar')) : [];
+    if (still || !(sl.length + ri.length + st.length + gs.length)) return;
+    sl.forEach(function (e) { e.classList.add('moves'); }); st.forEach(function (e) { e.classList.add('moves'); });
+    function part(e) { var r = e.getBoundingClientRect(), v = window.innerHeight; if (!r.width || r.bottom < -100 || r.top > v + 100) return null; return Math.max(0, Math.min(1, (v - r.top) / (v + r.height))); }
+    function tick() {
+      requestAnimationFrame(tick);
+      if (gb) { var gp = part(gb); if (gp !== null) { gs.forEach(function (e, i) { var q = 1 - Math.max(0, Math.min(1, (gp - .16 - i * .07) / .2)); q = q * q * q; e.setAttribute('transform', 'translate(' + (-q * 636).toFixed(1) + ' ' + (-q * 719).toFixed(1) + ')'); }); gi.style.transform = 'translate3d(' + (Math.max(0, Math.min(1, (gp - .36) / .3)) * (gb.clientWidth - gi.offsetWidth)).toFixed(1) + 'px,0,0)'; } }
+      sl.forEach(function (e) { var p = part(e), t = e.firstElementChild; if (p === null) return; var g = window.innerWidth < 760 ? 20 : 40, q = Math.max(0, Math.min(1, (p - .28) / .44)); t.style.transform = 'translate3d(' + (g + q * Math.min(0, window.innerWidth - t.scrollWidth - 2 * g)).toFixed(1) + 'px,0,0)'; });
+      ri.forEach(function (e) { var p = part(e.parentNode); if (p === null) return; e.style.transform = 'translate3d(0,' + ((p - .5) * e.dataset.rise * Math.min(90, window.innerWidth * .06)).toFixed(1) + 'px,0)'; });
+      st.forEach(function (e) { var p = part(e.ownerSVGElement.parentNode); if (p === null) return; e.style.strokeDashoffset = 1 - Math.max(0, Math.min(1, (p - .25) / .3)); });
+    }
+    requestAnimationFrame(tick);
+  })();
+  /* HNS: the monogram starts alone and large, then the rest of the name slides out from behind it */
+  (function () {
+    var box = ROOT.querySelector('.cs-name'); if (!box || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var m = box.querySelector('.hn-m'), l = Array.prototype.slice.call(box.querySelectorAll('.hn-l'));
+    function tick() {
+      requestAnimationFrame(tick);
+      var b = box.getBoundingClientRect(), v = window.innerHeight; if (!b.width || b.bottom < -80 || b.top > v + 80) return;
+      var z = Math.max(0, Math.min(1, ((v - b.top) / (v + b.height) - .22) / .25)), q = Math.min(1, z / .55); q = q * q * (3 - 2 * q);
+      var k = 1.75 - .75 * q, c = 212.5 - 115.4 * q;
+      m.setAttribute('transform', 'translate(' + c.toFixed(2) + ' 212.7) scale(' + k.toFixed(4) + ') translate(-97.1 -212.7)');
+      /* L, E, G, A, L arrive one after the other */
+      var w = Math.max(0, Math.min(1, (z - .5) / .5)) * 5.4;
+      l.forEach(function (g, i) { var o = Math.max(0, Math.min(1, w - i)); o = 1 - (1 - o) * (1 - o); g.style.opacity = o.toFixed(2); g.setAttribute('transform', 'translate(' + (-(1 - o) * 14).toFixed(2) + ' 0)'); });
+    }
+    requestAnimationFrame(tick);
+  })();
+  /* before and after: moves with the scroll until somebody takes hold of it */
+  (function () {
+    var box = ROOT.querySelector('.cs-ba'); if (!box) return;
+    var inp = box.querySelector('input'), held = false, still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function put(v) { box.style.setProperty('--x', v + '%'); inp.value = v; }
+    inp.addEventListener('input', function () { held = true; put(+inp.value); });
+    ['pointerdown', 'keydown'].forEach(function (n) { inp.addEventListener(n, function () { held = true; }); });
+    if (still) return;
+    function tick() {
+      if (held) return; requestAnimationFrame(tick);
+      var b = box.getBoundingClientRect(), v = window.innerHeight; if (!b.width || b.bottom < -80 || b.top > v + 80) return;
+      var q = Math.max(0, Math.min(1, ((v - b.top) / (v + b.height) - .3) / .3)); q = q * q * (3 - 2 * q); put((92 - 66 * q).toFixed(1));
+    }
+    requestAnimationFrame(tick);
+  })();
+  /* the four wines: the scroll opens one at a time, a mouse or a finger can choose too */
+  (function () {
+    var box = ROOT.querySelector('.cs-wines'); if (!box) return;
+    var it = Array.prototype.slice.call(box.children), hold = false, now = 0;
+    function on(i) { if (i === now) return; now = i; it.forEach(function (e, k) { e.classList.toggle('on', k === i); }); }
+    it.forEach(function (e, i) { e.addEventListener('mouseenter', function () { hold = true; on(i); }); e.addEventListener('click', function () { on(i); }); });
+    box.addEventListener('mouseleave', function () { hold = false; });
+    var last = -1;
+    window.addEventListener('scroll', function () {
+      if (hold) return; var b = box.getBoundingClientRect(), v = window.innerHeight; if (!b.width || b.bottom < 0 || b.top > v) return;
+      var q = ((v - b.top) / (v + b.height) - .3) / .36, i = Math.max(0, Math.min(3, Math.floor(q * 4))); if (i !== last) { last = i; on(i); }
+    }, { passive: true });
+  })();
+  /* Grey: the wolf draws itself, starting from the eye */
+  (function () {
+    var box = ROOT.querySelector('.gr-draw'); if (!box || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var art = box.querySelector('.gr-art'), ls = Array.prototype.slice.call(box.querySelectorAll('mask path')).map(function (e) { e.style.strokeDasharray = '1 2'; return { e: e, a: +e.dataset.a, b: +e.dataset.b }; }), was = -1;
+    function tick() {
+      requestAnimationFrame(tick);
+      var b = box.getBoundingClientRect(), v = window.innerHeight; if (!b.width || b.bottom < -80 || b.top > v + 80) return;
+      var q = Math.max(0, Math.min(1, ((v - b.top) / (v + b.height) - .12) / .34)); if (Math.abs(q - was) < .001 && q !== 1) return; if (q === was) return; was = q;
+      if (q >= 1) { art.removeAttribute('mask'); return; }
+      art.setAttribute('mask', 'url(#grm)');
+      ls.forEach(function (l) { var p = Math.max(0, Math.min(1, (q * 1.02 - l.a) / l.b)); l.e.style.strokeDashoffset = (1 - p).toFixed(3); l.e.style.opacity = p > 0 ? 1 : 0; });
+    }
+    requestAnimationFrame(tick);
+  })();
+  /* Koubaba: consonants first, then each small mark and its Latin vowel arrive together */
+  (function () {
+    var box = ROOT.querySelector('.kb-sound'); if (!box || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var co = Array.prototype.slice.call(box.querySelectorAll('.co')), vo = Array.prototype.slice.call(box.querySelectorAll('.vo'));
+    function c01(x) { return Math.max(0, Math.min(1, x)); }
+    function tick() {
+      requestAnimationFrame(tick);
+      var b = box.getBoundingClientRect(), v = window.innerHeight; if (!b.width || b.bottom < -80 || b.top > v + 80) return;
+      var q = c01(((v - b.top) / (v + b.height) - .1) / .37);
+      co.forEach(function (e, i) { var p = c01((q - i * .1) / .16); e.style.opacity = p.toFixed(2); });
+      vo.forEach(function (e, i) {
+        var p = c01((q - .42 - i * .15) / .2), s = 1 - Math.pow(1 - p, 3); e.style.opacity = Math.min(1, p * 3).toFixed(2);
+        e.firstChild.setAttribute('transform', 'translate(0 ' + (-(1 - s) * 60).toFixed(1) + ')'); e.lastChild.setAttribute('transform', 'translate(0 ' + ((1 - s) * 40).toFixed(1) + ')');
+      });
+    }
+    requestAnimationFrame(tick);
+  })();
   route();
 
   /* message form: posts to Web3Forms, which emails the message to Randa's Gmail. The access key is public by design. */
