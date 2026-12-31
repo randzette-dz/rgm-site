@@ -92,8 +92,8 @@
   })();
   route();
 
-  /* message form: posts to FormSubmit, which emails the message to Randa's Gmail (reply-to = visitor) */
-  var MAIL = 'randa.g.mahfouz@gmail.com', ENDPOINT = 'https://formsubmit.co/ajax/' + MAIL;
+  /* message form: posts to Web3Forms, which emails the message to Randa's Gmail. The access key is public by design. */
+  var MAIL = 'randa.g.mahfouz@gmail.com', ENDPOINT = 'https://api.web3forms.com/submit', FORM_KEY = 'e22d9081-aa3c-42f2-b6c5-f024af3f86e8';
   var PKG = { logo: 'pkg-logo', identity: 'pkg-identity', refresh: 'pkg-refresh' };
   ROOT.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('[data-pkg]'); if (!a) return;
@@ -110,11 +110,11 @@
     if (!msg) { show('err-msg', true); bad = true; }
     if (bad) return;
     var c = form.querySelector('input[name="pkg"]:checked');
-    var data = { name: val('f-name') || '(no name)', email: email, interested_in: c ? c.value : 'Not said', message: msg,
-      _subject: 'New message from your website' + (val('f-name') ? ': ' + val('f-name') : ''), _template: 'table', _captcha: 'false' };
+    var data = { access_key: FORM_KEY, name: val('f-name') || '(no name)', email: email, interested_in: c ? c.value : 'Not said', message: msg,
+      subject: 'New message from your website' + (val('f-name') ? ': ' + val('f-name') : '') };
     sendBtn.disabled = true; sendBtn.textContent = 'Sending…';
     fetch(ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' }, body: JSON.stringify(data) })
-      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) === 'false') throw new Error(j.message || 'failed'); }); })
+      .then(function (r) { return r.json().then(function (j) { if (!r.ok || String(j.success) !== 'true') throw new Error(j.message || 'failed'); }); })
       .then(function () {
         byId('s-name').textContent = val('f-name') ? ', ' + val('f-name').split(' ')[0] : '';
         form.hidden = true; show('sent', true);
