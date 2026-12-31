@@ -1,3 +1,10 @@
+/* fonts, served from this website */
+@font-face{font-family:Fraunces;src:url(f/fr.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(f/ws300.woff2) format("woff2");font-weight:300;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(f/ws400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Work Sans";src:url(f/ws500.woff2) format("woff2");font-weight:500;font-display:swap}
+@font-face{font-family:"Overpass Mono";src:url(f/om400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Overpass Mono";src:url(f/om600.woff2) format("woff2");font-weight:600;font-display:swap}
 /* rgm portfolio, Carrd version. Generated: edit the source, not this file. */
 #rgm {
   --ink: #15191f; --ink-2: #1c2129; --ink-3: #242a34; --paper: #f1f1ef; --orange: #f28c3c;

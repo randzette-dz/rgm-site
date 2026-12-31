@@ -1,0 +1,2353 @@
+{
+"/v2/arteme-bottles.jpg": {
+"set": [
+[
+2200,
+"/v2/w/arteme-bottles-2200.webp"
+]
+],
+"sizes": "(max-width: 600px) 103vw, (max-width: 1000px) 91vw, 84vw"
+},
+"/v2/arteme-cellar.jpg": {
+"set": [
+[
+320,
+"/v2/w/arteme-cellar-320.webp"
+],
+[
+480,
+"/v2/w/arteme-cellar-480.webp"
+],
+[
+640,
+"/v2/w/arteme-cellar-640.webp"
+],
+[
+860,
+"/v2/w/arteme-cellar-860.webp"
+],
+[
+1200,
+"/v2/w/arteme-cellar-1200.webp"
+],
+[
+1600,
+"/v2/w/arteme-cellar-1600.webp"
+],
+[
+2000,
+"/v2/w/arteme-cellar-2000.webp"
+],
+[
+2200,
+"/v2/w/arteme-cellar-2200.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 91vw, 84vw"
+},
+"/v2/case-da-chateau.webp": {
+"set": [
+[
+304,
+"/v2/w/case-da-chateau-304.webp"
+]
+],
+"sizes": "(max-width: 600px) 19vw, (max-width: 1000px) 11vw, 11vw"
+},
+"/v2/case-da-open-m.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-da-open-m-320.webp"
+],
+[
+480,
+"/v2/w/case-da-open-m-480.webp"
+],
+[
+640,
+"/v2/w/case-da-open-m-640.webp"
+],
+[
+860,
+"/v2/w/case-da-open-m-860.webp"
+],
+[
+1200,
+"/v2/w/case-da-open-m-1200.webp"
+]
+],
+"sizes": "100vw"
+},
+"/v2/case-da-open.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-da-open-320.webp"
+],
+[
+480,
+"/v2/w/case-da-open-480.webp"
+],
+[
+640,
+"/v2/w/case-da-open-640.webp"
+],
+[
+860,
+"/v2/w/case-da-open-860.webp"
+],
+[
+1200,
+"/v2/w/case-da-open-1200.webp"
+],
+[
+1600,
+"/v2/w/case-da-open-1600.webp"
+],
+[
+2000,
+"/v2/w/case-da-open-2000.webp"
+],
+[
+2600,
+"/v2/w/case-da-open-2600.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 95vw, 103vw"
+},
+"/v2/case-da-red.webp": {
+"set": [
+[
+304,
+"/v2/w/case-da-red-304.webp"
+]
+],
+"sizes": "(max-width: 600px) 19vw, (max-width: 1000px) 11vw, 11vw"
+},
+"/v2/case-da-rose.webp": {
+"set": [
+[
+304,
+"/v2/w/case-da-rose-304.webp"
+]
+],
+"sizes": "(max-width: 600px) 19vw, (max-width: 1000px) 11vw, 11vw"
+},
+"/v2/case-da-white.webp": {
+"set": [
+[
+304,
+"/v2/w/case-da-white-304.webp"
+]
+],
+"sizes": "(max-width: 600px) 19vw, (max-width: 1000px) 11vw, 11vw"
+},
+"/v2/case-gqs-open-m.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-gqs-open-m-320.webp"
+],
+[
+480,
+"/v2/w/case-gqs-open-m-480.webp"
+],
+[
+640,
+"/v2/w/case-gqs-open-m-640.webp"
+],
+[
+860,
+"/v2/w/case-gqs-open-m-860.webp"
+],
+[
+1200,
+"/v2/w/case-gqs-open-m-1200.webp"
+]
+],
+"sizes": "100vw"
+},
+"/v2/case-gqs-open.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-gqs-open-320.webp"
+],
+[
+480,
+"/v2/w/case-gqs-open-480.webp"
+],
+[
+640,
+"/v2/w/case-gqs-open-640.webp"
+],
+[
+860,
+"/v2/w/case-gqs-open-860.webp"
+],
+[
+1200,
+"/v2/w/case-gqs-open-1200.webp"
+],
+[
+1600,
+"/v2/w/case-gqs-open-1600.webp"
+],
+[
+2000,
+"/v2/w/case-gqs-open-2000.webp"
+],
+[
+2600,
+"/v2/w/case-gqs-open-2600.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 95vw, 113vw"
+},
+"/v2/case-gr-open-m.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-gr-open-m-320.webp"
+],
+[
+480,
+"/v2/w/case-gr-open-m-480.webp"
+],
+[
+640,
+"/v2/w/case-gr-open-m-640.webp"
+],
+[
+860,
+"/v2/w/case-gr-open-m-860.webp"
+],
+[
+1200,
+"/v2/w/case-gr-open-m-1200.webp"
+]
+],
+"sizes": "100vw"
+},
+"/v2/case-gr-open.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-gr-open-320.webp"
+],
+[
+480,
+"/v2/w/case-gr-open-480.webp"
+],
+[
+640,
+"/v2/w/case-gr-open-640.webp"
+],
+[
+860,
+"/v2/w/case-gr-open-860.webp"
+],
+[
+1200,
+"/v2/w/case-gr-open-1200.webp"
+],
+[
+1600,
+"/v2/w/case-gr-open-1600.webp"
+],
+[
+2000,
+"/v2/w/case-gr-open-2000.webp"
+],
+[
+2600,
+"/v2/w/case-gr-open-2600.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 95vw, 126vw"
+},
+"/v2/case-hns-open-m.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-hns-open-m-320.webp"
+],
+[
+480,
+"/v2/w/case-hns-open-m-480.webp"
+],
+[
+640,
+"/v2/w/case-hns-open-m-640.webp"
+],
+[
+860,
+"/v2/w/case-hns-open-m-860.webp"
+],
+[
+1200,
+"/v2/w/case-hns-open-m-1200.webp"
+]
+],
+"sizes": "100vw"
+},
+"/v2/case-hns-open.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-hns-open-320.webp"
+],
+[
+480,
+"/v2/w/case-hns-open-480.webp"
+],
+[
+640,
+"/v2/w/case-hns-open-640.webp"
+],
+[
+860,
+"/v2/w/case-hns-open-860.webp"
+],
+[
+1200,
+"/v2/w/case-hns-open-1200.webp"
+],
+[
+1600,
+"/v2/w/case-hns-open-1600.webp"
+],
+[
+2000,
+"/v2/w/case-hns-open-2000.webp"
+],
+[
+2600,
+"/v2/w/case-hns-open-2600.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 95vw, 106vw"
+},
+"/v2/case-kb-open-m.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-kb-open-m-320.webp"
+],
+[
+480,
+"/v2/w/case-kb-open-m-480.webp"
+],
+[
+640,
+"/v2/w/case-kb-open-m-640.webp"
+],
+[
+860,
+"/v2/w/case-kb-open-m-860.webp"
+],
+[
+1200,
+"/v2/w/case-kb-open-m-1200.webp"
+]
+],
+"sizes": "100vw"
+},
+"/v2/case-kb-open.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-kb-open-320.webp"
+],
+[
+480,
+"/v2/w/case-kb-open-480.webp"
+],
+[
+640,
+"/v2/w/case-kb-open-640.webp"
+],
+[
+860,
+"/v2/w/case-kb-open-860.webp"
+],
+[
+1200,
+"/v2/w/case-kb-open-1200.webp"
+],
+[
+1600,
+"/v2/w/case-kb-open-1600.webp"
+],
+[
+2000,
+"/v2/w/case-kb-open-2000.webp"
+],
+[
+2600,
+"/v2/w/case-kb-open-2600.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 95vw, 113vw"
+},
+"/v2/case-ms-old.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-ms-old-320.webp"
+],
+[
+480,
+"/v2/w/case-ms-old-480.webp"
+],
+[
+640,
+"/v2/w/case-ms-old-640.webp"
+],
+[
+860,
+"/v2/w/case-ms-old-860.webp"
+],
+[
+1200,
+"/v2/w/case-ms-old-1200.webp"
+],
+[
+1500,
+"/v2/w/case-ms-old-1500.webp"
+]
+],
+"sizes": "(max-width: 600px) 67vw, (max-width: 1000px) 57vw, 60vw"
+},
+"/v2/case-ms-open-m.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-ms-open-m-320.webp"
+],
+[
+480,
+"/v2/w/case-ms-open-m-480.webp"
+],
+[
+640,
+"/v2/w/case-ms-open-m-640.webp"
+],
+[
+860,
+"/v2/w/case-ms-open-m-860.webp"
+],
+[
+1200,
+"/v2/w/case-ms-open-m-1200.webp"
+]
+],
+"sizes": "100vw"
+},
+"/v2/case-ms-open.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-ms-open-320.webp"
+],
+[
+480,
+"/v2/w/case-ms-open-480.webp"
+],
+[
+640,
+"/v2/w/case-ms-open-640.webp"
+],
+[
+860,
+"/v2/w/case-ms-open-860.webp"
+],
+[
+1200,
+"/v2/w/case-ms-open-1200.webp"
+],
+[
+1600,
+"/v2/w/case-ms-open-1600.webp"
+],
+[
+2000,
+"/v2/w/case-ms-open-2000.webp"
+],
+[
+2600,
+"/v2/w/case-ms-open-2600.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 95vw, 113vw"
+},
+"/v2/case-spoffi-app.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-spoffi-app-320.webp"
+],
+[
+480,
+"/v2/w/case-spoffi-app-480.webp"
+],
+[
+640,
+"/v2/w/case-spoffi-app-640.webp"
+],
+[
+860,
+"/v2/w/case-spoffi-app-860.webp"
+],
+[
+1200,
+"/v2/w/case-spoffi-app-1200.webp"
+],
+[
+1600,
+"/v2/w/case-spoffi-app-1600.webp"
+],
+[
+2000,
+"/v2/w/case-spoffi-app-2000.webp"
+]
+],
+"sizes": "(max-width: 600px) 122vw, (max-width: 1000px) 91vw, 84vw"
+},
+"/v2/case-spoffi-open-m.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-spoffi-open-m-320.webp"
+],
+[
+480,
+"/v2/w/case-spoffi-open-m-480.webp"
+],
+[
+640,
+"/v2/w/case-spoffi-open-m-640.webp"
+],
+[
+860,
+"/v2/w/case-spoffi-open-m-860.webp"
+],
+[
+1200,
+"/v2/w/case-spoffi-open-m-1200.webp"
+]
+],
+"sizes": "100vw"
+},
+"/v2/case-spoffi-open.jpg": {
+"set": [
+[
+320,
+"/v2/w/case-spoffi-open-320.webp"
+],
+[
+480,
+"/v2/w/case-spoffi-open-480.webp"
+],
+[
+640,
+"/v2/w/case-spoffi-open-640.webp"
+],
+[
+860,
+"/v2/w/case-spoffi-open-860.webp"
+],
+[
+1200,
+"/v2/w/case-spoffi-open-1200.webp"
+],
+[
+1600,
+"/v2/w/case-spoffi-open-1600.webp"
+],
+[
+2000,
+"/v2/w/case-spoffi-open-2000.webp"
+],
+[
+2600,
+"/v2/w/case-spoffi-open-2600.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 95vw, 113vw"
+},
+"/v2/gqs-ig-phone.jpg": {
+"set": [
+[
+320,
+"/v2/w/gqs-ig-phone-320.webp"
+],
+[
+480,
+"/v2/w/gqs-ig-phone-480.webp"
+],
+[
+640,
+"/v2/w/gqs-ig-phone-640.webp"
+],
+[
+800,
+"/v2/w/gqs-ig-phone-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 29vw, (max-width: 1000px) 19vw, 20vw"
+},
+"/v2/gqs-live-desktop.jpg": {
+"set": [
+[
+320,
+"/v2/w/gqs-live-desktop-320.webp"
+],
+[
+480,
+"/v2/w/gqs-live-desktop-480.webp"
+],
+[
+640,
+"/v2/w/gqs-live-desktop-640.webp"
+],
+[
+860,
+"/v2/w/gqs-live-desktop-860.webp"
+],
+[
+1200,
+"/v2/w/gqs-live-desktop-1200.webp"
+],
+[
+1374,
+"/v2/w/gqs-live-desktop-1374.webp"
+]
+],
+"sizes": "(max-width: 600px) 57vw, (max-width: 1000px) 60vw, 55vw"
+},
+"/v2/gqs-live-phone.jpg": {
+"set": [
+[
+320,
+"/v2/w/gqs-live-phone-320.webp"
+],
+[
+485,
+"/v2/w/gqs-live-phone-485.webp"
+]
+],
+"sizes": "(max-width: 600px) 18vw, (max-width: 1000px) 19vw, 17vw"
+},
+"/v2/gqs-post-believe.jpg": {
+"set": [
+[
+320,
+"/v2/w/gqs-post-believe-320.webp"
+],
+[
+480,
+"/v2/w/gqs-post-believe-480.webp"
+],
+[
+640,
+"/v2/w/gqs-post-believe-640.webp"
+],
+[
+800,
+"/v2/w/gqs-post-believe-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 20vw, (max-width: 1000px) 14vw, 15vw"
+},
+"/v2/gqs-post-dubai.jpg": {
+"set": [
+[
+320,
+"/v2/w/gqs-post-dubai-320.webp"
+],
+[
+480,
+"/v2/w/gqs-post-dubai-480.webp"
+],
+[
+640,
+"/v2/w/gqs-post-dubai-640.webp"
+],
+[
+800,
+"/v2/w/gqs-post-dubai-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 20vw, (max-width: 1000px) 14vw, 15vw"
+},
+"/v2/gqs-post-hands.jpg": {
+"set": [
+[
+320,
+"/v2/w/gqs-post-hands-320.webp"
+],
+[
+480,
+"/v2/w/gqs-post-hands-480.webp"
+],
+[
+640,
+"/v2/w/gqs-post-hands-640.webp"
+],
+[
+800,
+"/v2/w/gqs-post-hands-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 20vw, (max-width: 1000px) 14vw, 15vw"
+},
+"/v2/gqs-post-logo.jpg": {
+"set": [
+[
+320,
+"/v2/w/gqs-post-logo-320.webp"
+],
+[
+480,
+"/v2/w/gqs-post-logo-480.webp"
+],
+[
+640,
+"/v2/w/gqs-post-logo-640.webp"
+],
+[
+800,
+"/v2/w/gqs-post-logo-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 20vw, (max-width: 1000px) 14vw, 15vw"
+},
+"/v2/hns-live-website.jpg": {
+"set": [
+[
+320,
+"/v2/w/hns-live-website-320.webp"
+],
+[
+480,
+"/v2/w/hns-live-website-480.webp"
+],
+[
+640,
+"/v2/w/hns-live-website-640.webp"
+],
+[
+860,
+"/v2/w/hns-live-website-860.webp"
+],
+[
+1200,
+"/v2/w/hns-live-website-1200.webp"
+],
+[
+1372,
+"/v2/w/hns-live-website-1372.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 81vw, 63vw"
+},
+"/v2/img/da-card-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-da-card-1-320.webp"
+],
+[
+480,
+"/v2/w/img-da-card-1-480.webp"
+],
+[
+640,
+"/v2/w/img-da-card-1-640.webp"
+],
+[
+860,
+"/v2/w/img-da-card-1-860.webp"
+],
+[
+1100,
+"/v2/w/img-da-card-1-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/img/da-card-3.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-da-card-3-320.webp"
+],
+[
+480,
+"/v2/w/img-da-card-3-480.webp"
+],
+[
+640,
+"/v2/w/img-da-card-3-640.webp"
+],
+[
+860,
+"/v2/w/img-da-card-3-860.webp"
+],
+[
+1100,
+"/v2/w/img-da-card-3-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/img/da-card-4.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-da-card-4-320.webp"
+],
+[
+480,
+"/v2/w/img-da-card-4-480.webp"
+],
+[
+640,
+"/v2/w/img-da-card-4-640.webp"
+],
+[
+860,
+"/v2/w/img-da-card-4-860.webp"
+],
+[
+1100,
+"/v2/w/img-da-card-4-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/img/da-card-5.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-da-card-5-320.webp"
+],
+[
+480,
+"/v2/w/img-da-card-5-480.webp"
+],
+[
+640,
+"/v2/w/img-da-card-5-640.webp"
+],
+[
+860,
+"/v2/w/img-da-card-5-860.webp"
+],
+[
+1100,
+"/v2/w/img-da-card-5-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/img/da-card-6.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-da-card-6-320.webp"
+],
+[
+480,
+"/v2/w/img-da-card-6-480.webp"
+],
+[
+640,
+"/v2/w/img-da-card-6-640.webp"
+],
+[
+860,
+"/v2/w/img-da-card-6-860.webp"
+],
+[
+1100,
+"/v2/w/img-da-card-6-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/img/grey-bag.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-grey-bag-320.webp"
+],
+[
+480,
+"/v2/w/img-grey-bag-480.webp"
+],
+[
+640,
+"/v2/w/img-grey-bag-640.webp"
+],
+[
+860,
+"/v2/w/img-grey-bag-860.webp"
+],
+[
+1200,
+"/v2/w/img-grey-bag-1200.webp"
+],
+[
+1400,
+"/v2/w/img-grey-bag-1400.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 31vw, 33vw"
+},
+"/v2/img/grey-env.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-grey-env-320.webp"
+],
+[
+480,
+"/v2/w/img-grey-env-480.webp"
+],
+[
+640,
+"/v2/w/img-grey-env-640.webp"
+],
+[
+860,
+"/v2/w/img-grey-env-860.webp"
+],
+[
+1200,
+"/v2/w/img-grey-env-1200.webp"
+],
+[
+1400,
+"/v2/w/img-grey-env-1400.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 31vw, 33vw"
+},
+"/v2/img/grey-folder.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-grey-folder-320.webp"
+],
+[
+480,
+"/v2/w/img-grey-folder-480.webp"
+],
+[
+640,
+"/v2/w/img-grey-folder-640.webp"
+],
+[
+860,
+"/v2/w/img-grey-folder-860.webp"
+],
+[
+1200,
+"/v2/w/img-grey-folder-1200.webp"
+],
+[
+1400,
+"/v2/w/img-grey-folder-1400.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 44vw, 42vw"
+},
+"/v2/img/grey-mug.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-grey-mug-320.webp"
+],
+[
+480,
+"/v2/w/img-grey-mug-480.webp"
+],
+[
+640,
+"/v2/w/img-grey-mug-640.webp"
+],
+[
+860,
+"/v2/w/img-grey-mug-860.webp"
+],
+[
+1200,
+"/v2/w/img-grey-mug-1200.webp"
+],
+[
+1400,
+"/v2/w/img-grey-mug-1400.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 44vw, 42vw"
+},
+"/v2/img/grey-pad.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-grey-pad-320.webp"
+],
+[
+480,
+"/v2/w/img-grey-pad-480.webp"
+],
+[
+640,
+"/v2/w/img-grey-pad-640.webp"
+],
+[
+860,
+"/v2/w/img-grey-pad-860.webp"
+],
+[
+1200,
+"/v2/w/img-grey-pad-1200.webp"
+],
+[
+1400,
+"/v2/w/img-grey-pad-1400.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 31vw, 33vw"
+},
+"/v2/img/grey-stamp.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-grey-stamp-320.webp"
+],
+[
+480,
+"/v2/w/img-grey-stamp-480.webp"
+],
+[
+640,
+"/v2/w/img-grey-stamp-640.webp"
+],
+[
+860,
+"/v2/w/img-grey-stamp-860.webp"
+],
+[
+1200,
+"/v2/w/img-grey-stamp-1200.webp"
+],
+[
+1400,
+"/v2/w/img-grey-stamp-1400.webp"
+]
+],
+"sizes": "(max-width: 600px) 60vw, (max-width: 1000px) 31vw, 33vw"
+},
+"/v2/img/grey-wall.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-grey-wall-320.webp"
+],
+[
+480,
+"/v2/w/img-grey-wall-480.webp"
+],
+[
+640,
+"/v2/w/img-grey-wall-640.webp"
+],
+[
+860,
+"/v2/w/img-grey-wall-860.webp"
+],
+[
+1200,
+"/v2/w/img-grey-wall-1200.webp"
+],
+[
+1400,
+"/v2/w/img-grey-wall-1400.webp"
+]
+],
+"sizes": "(max-width: 600px) 86vw, (max-width: 1000px) 91vw, 84vw"
+},
+"/v2/img/hns-card-back.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-hns-card-back-320.webp"
+],
+[
+480,
+"/v2/w/img-hns-card-back-480.webp"
+],
+[
+640,
+"/v2/w/img-hns-card-back-640.webp"
+],
+[
+860,
+"/v2/w/img-hns-card-back-860.webp"
+],
+[
+1100,
+"/v2/w/img-hns-card-back-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 40vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/img/hns-card-front.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-hns-card-front-320.webp"
+],
+[
+480,
+"/v2/w/img-hns-card-front-480.webp"
+],
+[
+640,
+"/v2/w/img-hns-card-front-640.webp"
+],
+[
+860,
+"/v2/w/img-hns-card-front-860.webp"
+],
+[
+1100,
+"/v2/w/img-hns-card-front-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 40vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/img/hns-letterhead.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-hns-letterhead-320.webp"
+],
+[
+480,
+"/v2/w/img-hns-letterhead-480.webp"
+],
+[
+640,
+"/v2/w/img-hns-letterhead-640.webp"
+],
+[
+900,
+"/v2/w/img-hns-letterhead-900.webp"
+]
+],
+"sizes": "(max-width: 600px) 28vw, (max-width: 1000px) 23vw, 25vw"
+},
+"/v2/img/kb-slide-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-kb-slide-1-320.webp"
+],
+[
+480,
+"/v2/w/img-kb-slide-1-480.webp"
+],
+[
+640,
+"/v2/w/img-kb-slide-1-640.webp"
+],
+[
+860,
+"/v2/w/img-kb-slide-1-860.webp"
+],
+[
+1200,
+"/v2/w/img-kb-slide-1-1200.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 39vw, 36vw"
+},
+"/v2/img/kb-slide-3.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-kb-slide-3-320.webp"
+],
+[
+480,
+"/v2/w/img-kb-slide-3-480.webp"
+],
+[
+640,
+"/v2/w/img-kb-slide-3-640.webp"
+],
+[
+860,
+"/v2/w/img-kb-slide-3-860.webp"
+],
+[
+1200,
+"/v2/w/img-kb-slide-3-1200.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 39vw, 36vw"
+},
+"/v2/img/ms-before-after.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-ms-before-after-320.webp"
+],
+[
+480,
+"/v2/w/img-ms-before-after-480.webp"
+],
+[
+640,
+"/v2/w/img-ms-before-after-640.webp"
+],
+[
+860,
+"/v2/w/img-ms-before-after-860.webp"
+],
+[
+1200,
+"/v2/w/img-ms-before-after-1200.webp"
+],
+[
+1400,
+"/v2/w/img-ms-before-after-1400.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 91vw, 84vw"
+},
+"/v2/img/ms-card-back.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-ms-card-back-320.webp"
+],
+[
+480,
+"/v2/w/img-ms-card-back-480.webp"
+],
+[
+640,
+"/v2/w/img-ms-card-back-640.webp"
+],
+[
+860,
+"/v2/w/img-ms-card-back-860.webp"
+],
+[
+1100,
+"/v2/w/img-ms-card-back-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 44vw, 42vw"
+},
+"/v2/img/ms-card-front.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-ms-card-front-320.webp"
+],
+[
+480,
+"/v2/w/img-ms-card-front-480.webp"
+],
+[
+640,
+"/v2/w/img-ms-card-front-640.webp"
+],
+[
+860,
+"/v2/w/img-ms-card-front-860.webp"
+],
+[
+1100,
+"/v2/w/img-ms-card-front-1100.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 44vw, 42vw"
+},
+"/v2/img/ms-letterhead.jpg": {
+"set": [
+[
+320,
+"/v2/w/img-ms-letterhead-320.webp"
+],
+[
+480,
+"/v2/w/img-ms-letterhead-480.webp"
+],
+[
+640,
+"/v2/w/img-ms-letterhead-640.webp"
+],
+[
+900,
+"/v2/w/img-ms-letterhead-900.webp"
+]
+],
+"sizes": "(max-width: 600px) 28vw, (max-width: 1000px) 23vw, 25vw"
+},
+"/v2/img/rgm-light.png": {
+"set": [
+[
+168,
+"/v2/w/img-rgm-light-168.webp"
+]
+],
+"sizes": "(max-width: 600px) 18vw, (max-width: 1000px) 9vw, 6vw"
+},
+"/v2/koubaba-a5-notebook-open.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-a5-notebook-open-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-a5-notebook-open-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-a5-notebook-open-640.webp"
+],
+[
+860,
+"/v2/w/koubaba-a5-notebook-open-860.webp"
+],
+[
+1200,
+"/v2/w/koubaba-a5-notebook-open-1200.webp"
+],
+[
+1600,
+"/v2/w/koubaba-a5-notebook-open-1600.webp"
+]
+],
+"sizes": "(max-width: 600px) 63vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/koubaba-a5-notebook.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-a5-notebook-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-a5-notebook-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-a5-notebook-640.webp"
+],
+[
+860,
+"/v2/w/koubaba-a5-notebook-860.webp"
+],
+[
+1200,
+"/v2/w/koubaba-a5-notebook-1200.webp"
+],
+[
+1600,
+"/v2/w/koubaba-a5-notebook-1600.webp"
+]
+],
+"sizes": "(max-width: 600px) 63vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/koubaba-bow-tie.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-bow-tie-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-bow-tie-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-bow-tie-640.webp"
+],
+[
+860,
+"/v2/w/koubaba-bow-tie-860.webp"
+],
+[
+1200,
+"/v2/w/koubaba-bow-tie-1200.webp"
+],
+[
+1600,
+"/v2/w/koubaba-bow-tie-1600.webp"
+]
+],
+"sizes": "(max-width: 600px) 63vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/koubaba-card-holders.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-card-holders-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-card-holders-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-card-holders-640.webp"
+],
+[
+860,
+"/v2/w/koubaba-card-holders-860.webp"
+],
+[
+1200,
+"/v2/w/koubaba-card-holders-1200.webp"
+],
+[
+1600,
+"/v2/w/koubaba-card-holders-1600.webp"
+]
+],
+"sizes": "(max-width: 600px) 63vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/koubaba-detail-a5.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-detail-a5-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-detail-a5-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-detail-a5-640.webp"
+],
+[
+800,
+"/v2/w/koubaba-detail-a5-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 61vw, (max-width: 1000px) 47vw, 37vw"
+},
+"/v2/koubaba-detail-notebook.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-detail-notebook-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-detail-notebook-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-detail-notebook-640.webp"
+],
+[
+800,
+"/v2/w/koubaba-detail-notebook-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 61vw, (max-width: 1000px) 47vw, 37vw"
+},
+"/v2/koubaba-detail-passport.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-detail-passport-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-detail-passport-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-detail-passport-640.webp"
+],
+[
+800,
+"/v2/w/koubaba-detail-passport-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 61vw, (max-width: 1000px) 47vw, 37vw"
+},
+"/v2/koubaba-detail-pouch.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-detail-pouch-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-detail-pouch-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-detail-pouch-640.webp"
+],
+[
+800,
+"/v2/w/koubaba-detail-pouch-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 61vw, (max-width: 1000px) 47vw, 37vw"
+},
+"/v2/koubaba-notebook-holder.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-notebook-holder-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-notebook-holder-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-notebook-holder-640.webp"
+],
+[
+860,
+"/v2/w/koubaba-notebook-holder-860.webp"
+],
+[
+1200,
+"/v2/w/koubaba-notebook-holder-1200.webp"
+],
+[
+1600,
+"/v2/w/koubaba-notebook-holder-1600.webp"
+]
+],
+"sizes": "(max-width: 600px) 63vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/koubaba-passport-holder.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-passport-holder-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-passport-holder-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-passport-holder-640.webp"
+],
+[
+860,
+"/v2/w/koubaba-passport-holder-860.webp"
+],
+[
+1200,
+"/v2/w/koubaba-passport-holder-1200.webp"
+],
+[
+1600,
+"/v2/w/koubaba-passport-holder-1600.webp"
+]
+],
+"sizes": "(max-width: 600px) 63vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/koubaba-pouch.jpg": {
+"set": [
+[
+320,
+"/v2/w/koubaba-pouch-320.webp"
+],
+[
+480,
+"/v2/w/koubaba-pouch-480.webp"
+],
+[
+640,
+"/v2/w/koubaba-pouch-640.webp"
+],
+[
+860,
+"/v2/w/koubaba-pouch-860.webp"
+],
+[
+1200,
+"/v2/w/koubaba-pouch-1200.webp"
+],
+[
+1600,
+"/v2/w/koubaba-pouch-1600.webp"
+]
+],
+"sizes": "(max-width: 600px) 63vw, (max-width: 1000px) 33vw, 35vw"
+},
+"/v2/middleside-instagram.jpg": {
+"set": [
+[
+320,
+"/v2/w/middleside-instagram-320.webp"
+],
+[
+480,
+"/v2/w/middleside-instagram-480.webp"
+],
+[
+600,
+"/v2/w/middleside-instagram-600.webp"
+]
+],
+"sizes": "(max-width: 600px) 77vw, (max-width: 1000px) 44vw, 27vw"
+},
+"/v2/play-arteme-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-arteme-1-320.webp"
+],
+[
+480,
+"/v2/w/play-arteme-1-480.webp"
+],
+[
+640,
+"/v2/w/play-arteme-1-640.webp"
+],
+[
+800,
+"/v2/w/play-arteme-1-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 39vw, (max-width: 1000px) 20vw, 19vw"
+},
+"/v2/play-arteme-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-arteme-2-320.webp"
+],
+[
+480,
+"/v2/w/play-arteme-2-480.webp"
+],
+[
+640,
+"/v2/w/play-arteme-2-640.webp"
+],
+[
+800,
+"/v2/w/play-arteme-2-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 46vw, (max-width: 1000px) 26vw, 23vw"
+},
+"/v2/play-gqs-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-gqs-1-320.webp"
+],
+[
+480,
+"/v2/w/play-gqs-1-480.webp"
+],
+[
+640,
+"/v2/w/play-gqs-1-640.webp"
+],
+[
+860,
+"/v2/w/play-gqs-1-860.webp"
+],
+[
+1200,
+"/v2/w/play-gqs-1-1200.webp"
+],
+[
+1333,
+"/v2/w/play-gqs-1-1333.webp"
+]
+],
+"sizes": "(max-width: 600px) 76vw, (max-width: 1000px) 58vw, 63vw"
+},
+"/v2/play-gqs-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-gqs-2-320.webp"
+],
+[
+480,
+"/v2/w/play-gqs-2-480.webp"
+],
+[
+640,
+"/v2/w/play-gqs-2-640.webp"
+],
+[
+860,
+"/v2/w/play-gqs-2-860.webp"
+],
+[
+1200,
+"/v2/w/play-gqs-2-1200.webp"
+],
+[
+1333,
+"/v2/w/play-gqs-2-1333.webp"
+]
+],
+"sizes": "(max-width: 600px) 65vw, (max-width: 1000px) 34vw, 32vw"
+},
+"/v2/play-grey-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-grey-1-320.webp"
+],
+[
+480,
+"/v2/w/play-grey-1-480.webp"
+],
+[
+640,
+"/v2/w/play-grey-1-640.webp"
+],
+[
+860,
+"/v2/w/play-grey-1-860.webp"
+],
+[
+1200,
+"/v2/w/play-grey-1-1200.webp"
+],
+[
+1333,
+"/v2/w/play-grey-1-1333.webp"
+]
+],
+"sizes": "(max-width: 600px) 65vw, (max-width: 1000px) 43vw, 38vw"
+},
+"/v2/play-grey-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-grey-2-320.webp"
+],
+[
+480,
+"/v2/w/play-grey-2-480.webp"
+],
+[
+640,
+"/v2/w/play-grey-2-640.webp"
+],
+[
+800,
+"/v2/w/play-grey-2-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 39vw, (max-width: 1000px) 20vw, 19vw"
+},
+"/v2/play-hns-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-hns-1-320.webp"
+],
+[
+480,
+"/v2/w/play-hns-1-480.webp"
+],
+[
+640,
+"/v2/w/play-hns-1-640.webp"
+],
+[
+800,
+"/v2/w/play-hns-1-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 39vw, (max-width: 1000px) 20vw, 19vw"
+},
+"/v2/play-hns-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-hns-2-320.webp"
+],
+[
+480,
+"/v2/w/play-hns-2-480.webp"
+],
+[
+640,
+"/v2/w/play-hns-2-640.webp"
+],
+[
+860,
+"/v2/w/play-hns-2-860.webp"
+],
+[
+1000,
+"/v2/w/play-hns-2-1000.webp"
+]
+],
+"sizes": "(max-width: 600px) 57vw, (max-width: 1000px) 58vw, 63vw"
+},
+"/v2/play-koubaba-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-koubaba-1-320.webp"
+],
+[
+480,
+"/v2/w/play-koubaba-1-480.webp"
+],
+[
+640,
+"/v2/w/play-koubaba-1-640.webp"
+],
+[
+860,
+"/v2/w/play-koubaba-1-860.webp"
+],
+[
+1000,
+"/v2/w/play-koubaba-1-1000.webp"
+]
+],
+"sizes": "(max-width: 600px) 49vw, (max-width: 1000px) 25vw, 24vw"
+},
+"/v2/play-koubaba-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-koubaba-2-320.webp"
+],
+[
+480,
+"/v2/w/play-koubaba-2-480.webp"
+],
+[
+640,
+"/v2/w/play-koubaba-2-640.webp"
+],
+[
+860,
+"/v2/w/play-koubaba-2-860.webp"
+],
+[
+1200,
+"/v2/w/play-koubaba-2-1200.webp"
+],
+[
+1333,
+"/v2/w/play-koubaba-2-1333.webp"
+]
+],
+"sizes": "(max-width: 600px) 65vw, (max-width: 1000px) 43vw, 38vw"
+},
+"/v2/play-middleside-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-middleside-1-320.webp"
+],
+[
+480,
+"/v2/w/play-middleside-1-480.webp"
+],
+[
+640,
+"/v2/w/play-middleside-1-640.webp"
+],
+[
+860,
+"/v2/w/play-middleside-1-860.webp"
+],
+[
+1200,
+"/v2/w/play-middleside-1-1200.webp"
+],
+[
+1333,
+"/v2/w/play-middleside-1-1333.webp"
+]
+],
+"sizes": "(max-width: 600px) 76vw, (max-width: 1000px) 58vw, 63vw"
+},
+"/v2/play-middleside-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-middleside-2-320.webp"
+],
+[
+480,
+"/v2/w/play-middleside-2-480.webp"
+],
+[
+640,
+"/v2/w/play-middleside-2-640.webp"
+],
+[
+860,
+"/v2/w/play-middleside-2-860.webp"
+],
+[
+1000,
+"/v2/w/play-middleside-2-1000.webp"
+]
+],
+"sizes": "(max-width: 600px) 49vw, (max-width: 1000px) 25vw, 24vw"
+},
+"/v2/play-spoffi-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-spoffi-1-320.webp"
+],
+[
+480,
+"/v2/w/play-spoffi-1-480.webp"
+],
+[
+640,
+"/v2/w/play-spoffi-1-640.webp"
+],
+[
+800,
+"/v2/w/play-spoffi-1-800.webp"
+]
+],
+"sizes": "(max-width: 600px) 39vw, (max-width: 1000px) 20vw, 19vw"
+},
+"/v2/play-spoffi-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/play-spoffi-2-320.webp"
+],
+[
+480,
+"/v2/w/play-spoffi-2-480.webp"
+],
+[
+640,
+"/v2/w/play-spoffi-2-640.webp"
+],
+[
+860,
+"/v2/w/play-spoffi-2-860.webp"
+],
+[
+1200,
+"/v2/w/play-spoffi-2-1200.webp"
+],
+[
+1333,
+"/v2/w/play-spoffi-2-1333.webp"
+]
+],
+"sizes": "(max-width: 600px) 67vw, (max-width: 1000px) 43vw, 38vw"
+},
+"/v2/randa.webp": {
+"set": [
+[
+320,
+"/v2/w/randa-320.webp"
+],
+[
+440,
+"/v2/w/randa-440.webp"
+],
+[
+600,
+"/v2/w/randa-600.webp"
+],
+[
+760,
+"/v2/w/randa-760.webp"
+],
+[
+960,
+"/v2/w/randa-960.webp"
+]
+],
+"sizes": "(max-width: 600px) 43vw, (max-width: 1000px) 31vw, 19vw"
+},
+"/v2/spoffi-guide-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-guide-1-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-guide-1-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-guide-1-640.webp"
+],
+[
+860,
+"/v2/w/spoffi-guide-1-860.webp"
+],
+[
+1200,
+"/v2/w/spoffi-guide-1-1200.webp"
+]
+],
+"sizes": "(max-width: 600px) 71vw, (max-width: 1000px) 38vw, 39vw"
+},
+"/v2/spoffi-guide-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-guide-2-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-guide-2-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-guide-2-640.webp"
+],
+[
+860,
+"/v2/w/spoffi-guide-2-860.webp"
+],
+[
+1200,
+"/v2/w/spoffi-guide-2-1200.webp"
+]
+],
+"sizes": "(max-width: 600px) 71vw, (max-width: 1000px) 38vw, 39vw"
+},
+"/v2/spoffi-guide-3.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-guide-3-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-guide-3-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-guide-3-640.webp"
+],
+[
+860,
+"/v2/w/spoffi-guide-3-860.webp"
+],
+[
+1200,
+"/v2/w/spoffi-guide-3-1200.webp"
+]
+],
+"sizes": "(max-width: 600px) 71vw, (max-width: 1000px) 38vw, 39vw"
+},
+"/v2/spoffi-guide-4.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-guide-4-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-guide-4-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-guide-4-640.webp"
+],
+[
+860,
+"/v2/w/spoffi-guide-4-860.webp"
+],
+[
+1200,
+"/v2/w/spoffi-guide-4-1200.webp"
+]
+],
+"sizes": "(max-width: 600px) 71vw, (max-width: 1000px) 38vw, 39vw"
+},
+"/v2/spoffi-post-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-post-1-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-post-1-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-post-1-640.webp"
+]
+],
+"sizes": "(max-width: 600px) 23vw, (max-width: 1000px) 18vw, 18vw"
+},
+"/v2/spoffi-post-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-post-2-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-post-2-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-post-2-640.webp"
+]
+],
+"sizes": "(max-width: 600px) 23vw, (max-width: 1000px) 18vw, 18vw"
+},
+"/v2/spoffi-post-3.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-post-3-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-post-3-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-post-3-640.webp"
+]
+],
+"sizes": "(max-width: 600px) 23vw, (max-width: 1000px) 18vw, 18vw"
+},
+"/v2/spoffi-site-1.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-site-1-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-site-1-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-site-1-640.webp"
+],
+[
+860,
+"/v2/w/spoffi-site-1-860.webp"
+],
+[
+1200,
+"/v2/w/spoffi-site-1-1200.webp"
+],
+[
+1300,
+"/v2/w/spoffi-site-1-1300.webp"
+]
+],
+"sizes": "(max-width: 600px) 33vw, (max-width: 1000px) 24vw, 26vw"
+},
+"/v2/spoffi-site-2.jpg": {
+"set": [
+[
+320,
+"/v2/w/spoffi-site-2-320.webp"
+],
+[
+480,
+"/v2/w/spoffi-site-2-480.webp"
+],
+[
+640,
+"/v2/w/spoffi-site-2-640.webp"
+],
+[
+860,
+"/v2/w/spoffi-site-2-860.webp"
+],
+[
+1200,
+"/v2/w/spoffi-site-2-1200.webp"
+],
+[
+1300,
+"/v2/w/spoffi-site-2-1300.webp"
+]
+],
+"sizes": "(max-width: 600px) 33vw, (max-width: 1000px) 24vw, 26vw"
+},
+"/v2/work-da.jpg": {
+"set": [
+[
+320,
+"/v2/w/work-da-320.webp"
+],
+[
+480,
+"/v2/w/work-da-480.webp"
+],
+[
+640,
+"/v2/w/work-da-640.webp"
+],
+[
+840,
+"/v2/w/work-da-840.webp"
+]
+],
+"sizes": "(max-width: 600px) 74vw, (max-width: 1000px) 59vw, 36vw"
+},
+"/v2/work-gqs.jpg": {
+"set": [
+[
+320,
+"/v2/w/work-gqs-320.webp"
+],
+[
+480,
+"/v2/w/work-gqs-480.webp"
+],
+[
+640,
+"/v2/w/work-gqs-640.webp"
+],
+[
+840,
+"/v2/w/work-gqs-840.webp"
+]
+],
+"sizes": "(max-width: 600px) 74vw, (max-width: 1000px) 59vw, 36vw"
+},
+"/v2/work-gr.jpg": {
+"set": [
+[
+320,
+"/v2/w/work-gr-320.webp"
+],
+[
+480,
+"/v2/w/work-gr-480.webp"
+],
+[
+640,
+"/v2/w/work-gr-640.webp"
+],
+[
+840,
+"/v2/w/work-gr-840.webp"
+]
+],
+"sizes": "(max-width: 600px) 74vw, (max-width: 1000px) 59vw, 36vw"
+},
+"/v2/work-hns.jpg": {
+"set": [
+[
+320,
+"/v2/w/work-hns-320.webp"
+],
+[
+480,
+"/v2/w/work-hns-480.webp"
+],
+[
+640,
+"/v2/w/work-hns-640.webp"
+],
+[
+840,
+"/v2/w/work-hns-840.webp"
+]
+],
+"sizes": "(max-width: 600px) 74vw, (max-width: 1000px) 59vw, 36vw"
+},
+"/v2/work-kb.jpg": {
+"set": [
+[
+320,
+"/v2/w/work-kb-320.webp"
+],
+[
+480,
+"/v2/w/work-kb-480.webp"
+],
+[
+640,
+"/v2/w/work-kb-640.webp"
+],
+[
+840,
+"/v2/w/work-kb-840.webp"
+]
+],
+"sizes": "(max-width: 600px) 74vw, (max-width: 1000px) 59vw, 36vw"
+},
+"/v2/work-ms.jpg": {
+"set": [
+[
+320,
+"/v2/w/work-ms-320.webp"
+],
+[
+480,
+"/v2/w/work-ms-480.webp"
+],
+[
+640,
+"/v2/w/work-ms-640.webp"
+],
+[
+840,
+"/v2/w/work-ms-840.webp"
+]
+],
+"sizes": "(max-width: 600px) 74vw, (max-width: 1000px) 59vw, 36vw"
+},
+"/v2/work-spoffi.jpg": {
+"set": [
+[
+320,
+"/v2/w/work-spoffi-320.webp"
+],
+[
+480,
+"/v2/w/work-spoffi-480.webp"
+],
+[
+640,
+"/v2/w/work-spoffi-640.webp"
+],
+[
+840,
+"/v2/w/work-spoffi-840.webp"
+]
+],
+"sizes": "(max-width: 600px) 74vw, (max-width: 1000px) 59vw, 36vw"
+}
+}

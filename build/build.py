@@ -51,6 +51,17 @@ def links(h):
     for n in re.findall(r'src="/(v2/[^"]+)"', h): assert os.path.exists(n), n
     return re.sub(r'(?<=\S)<br>', ' <br>', h)
 
+PICS = json.load(open('build/pictures.json'))  # smaller WebP copies of every picture, in v2/w/
+def light(h):
+    def img(m):
+        tag = m[0]; u = re.search(r' src="([^"]+)"', tag)[1]; p = PICS.get(u)
+        if not p: return tag
+        if len(p['set']) == 1: return tag.replace(' src="%s"' % u, ' src="%s"' % p['set'][0][1])
+        return tag.replace(' src="%s"' % u, ' src="%s" srcset="%s" sizes="%s"' % (u, ', '.join('%s %dw' % (f, w) for w, f in p['set']), p['sizes'])).replace('<img src', '<img decoding="async" src', 1)
+    def source(m):
+        p = PICS.get(m[2]); return m[0] if not p else '%ssrcset="%s" sizes="(max-width: 600px) 90vw, 100vw"' % (m[1], ', '.join('%s %dw' % (f, w) for w, f in p['set']))
+    return re.sub(r'<img\b[^>]*>', img, re.sub(r'(<source\b[^>]*?)srcset="([^" ,]+)"', source, h))
+
 GA = "<script async src=\"https://www.googletagmanager.com/gtag/js?id=G-XZREH2K9BQ\"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XZREH2K9BQ');</script>"
 PERSON = [{'@type': 'ProfessionalService', '@id': SITE + '/#studio', 'name': 'Randa Mahfouz · Brand Identity Designer', 'url': SITE + '/', 'image': SITE + '/share/home.jpg',
   'description': 'Brand identity designer based in Beirut. Logos, identity systems, brand guidelines and stationery for companies worldwide.',
@@ -65,6 +76,7 @@ def page(k):
     if k != 'centre': sec = re.sub(r'<h2( class="(?:mega|big-h)"[^>]*)>(.*?)</h2>', r'<h1\1>\2</h1>', sec, count=1, flags=re.S); assert '<h1' in sec, k
     inner = links(top) + '<svg width="0" height="0" style="position:absolute" aria-hidden="true">' + ''.join(v for s, v in symbols.items() if '#%s"' % s in sec) + '</svg>' \
         + '<main class="frame"><section class="page" data-page="%s">' % k + links(sec) + links(foot)
+    inner = light(inner)
     graph = list(PERSON)
     if k in NAME:
         pics = list(dict.fromkeys(re.findall(r'<img[^>]*src="(/v2/[^"]+)"', links(sec))))
@@ -85,14 +97,14 @@ def page(k):
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}">
 <meta property="og:image" content="{share}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/v2/img/favicon.svg"><link rel="icon" type="image/png" sizes="192x192" href="/share/icon-192.png"><link rel="apple-touch-icon" href="/share/icon-180.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;family=Work+Sans:wght@300;400;500&amp;family=Overpass+Mono:wght@400;600&amp;display=swap">
+<link rel="preload" href="/v2/f/fr.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/v2/rgm.css?v={ver('v2/rgm.css')}">
 <style>body{{margin:0;background:#15191f}}</style>
 <script type="application/ld+json">{json.dumps({'@context': 'https://schema.org', '@graph': graph}, ensure_ascii=False).replace('</', '<\\/')}</script>
 {GA}
 </head><body>
 <div id="rgm" data-page="{k}">{inner}</div>
+<script type="speculationrules">{{"prefetch":[{{"where":{{"href_matches":"/*"}},"eagerness":"moderate"}}]}}</script>
 <script src="/site.js?v={ver('site.js')}"></script>
 </body></html>
 '''
