@@ -157,21 +157,34 @@
     }
     requestAnimationFrame(tick);
   })();
-  /* HNS: the monogram starts alone and large, then the rest of the name slides out from behind it */
+  /* HNS: the monogram starts alone and large, then glides left while LEGAL is uncovered as one word, with a soft edge.
+     It plays by itself when the band is in view, so it never stops halfway. It is ready to play again once the band has left the screen. */
   (function () {
-    var box = ROOT.querySelector('.cs-name'); if (!box || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    var m = box.querySelector('.hn-m'), l = Array.prototype.slice.call(box.querySelectorAll('.hn-l'));
-    function tick() {
-      requestAnimationFrame(tick);
-      var b = box.getBoundingClientRect(), v = window.innerHeight; if (!b.width || b.bottom < -80 || b.top > v + 80) return;
-      var z = Math.max(0, Math.min(1, ((v - b.top) / (v + b.height) - .22) / .25)), q = Math.min(1, z / .55); q = q * q * (3 - 2 * q);
-      var k = 1.75 - .75 * q, c = 212.5 - 115.4 * q;
-      m.setAttribute('transform', 'translate(' + c.toFixed(2) + ' 212.7) scale(' + k.toFixed(4) + ') translate(-97.1 -212.7)');
-      /* L, E, G, A, L arrive one after the other */
-      var w = Math.max(0, Math.min(1, (z - .5) / .5)) * 5.4;
-      l.forEach(function (g, i) { var o = Math.max(0, Math.min(1, w - i)); o = 1 - (1 - o) * (1 - o); g.style.opacity = o.toFixed(2); g.setAttribute('transform', 'translate(' + (-(1 - o) * 14).toFixed(2) + ' 0)'); });
+    var box = ROOT.querySelector('.cs-name'); if (!box || !window.IntersectionObserver || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    var svg = box.querySelector('svg'), m = svg.querySelector('.hn-m'), l = Array.prototype.slice.call(svg.querySelectorAll('.hn-l')), NS = 'http://www.w3.org/2000/svg';
+    var d = document.createElementNS(NS, 'defs'), out = document.createElementNS(NS, 'g'), word = document.createElementNS(NS, 'g'), run = 0, done = false;
+    d.innerHTML = '<linearGradient id="hn-soft" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient><mask id="hn-mask" maskUnits="userSpaceOnUse" x="0" y="150" width="480" height="130"><rect x="0" y="150" width="480" height="130" fill="url(#hn-soft)"/></mask>';
+    svg.insertBefore(d, svg.firstChild); svg.insertBefore(out, m); out.setAttribute('mask', 'url(#hn-mask)'); out.appendChild(word); l.forEach(function (g) { word.appendChild(g); });
+    var grad = d.querySelector('linearGradient'), SOFT = 90, TIME = 2700;
+    function part(t, from, to) { return Math.max(0, Math.min(1, (t - from) / (to - from))); }
+    function glide(x) { return x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2; }
+    function soft(x) { return .5 - Math.cos(Math.PI * x) / 2; }
+    function draw(t) {
+      var q = glide(part(t, .05, .64)), r = soft(part(t, .48, 1)), e = 60 + r * 330;
+      m.setAttribute('transform', 'translate(' + (212.5 - 115.4 * q).toFixed(3) + ' 212.7) scale(' + (1.75 - .75 * q).toFixed(5) + ') translate(-97.1 -212.7)');
+      grad.setAttribute('gradientTransform', 'translate(' + e.toFixed(2) + ' 0) scale(' + SOFT + ' 1)');
+      word.setAttribute('transform', 'translate(' + (-12 * Math.pow(1 - part(t, .48, 1), 3)).toFixed(3) + ' 0)');
     }
-    requestAnimationFrame(tick);
+    function play() {
+      var id = ++run, t0 = 0; done = true;
+      requestAnimationFrame(function step(now) { if (id !== run) return; t0 = t0 || now; var t = Math.min(1, (now - t0) / TIME); draw(t); if (t < 1) requestAnimationFrame(step); });
+    }
+    draw(0);
+    new IntersectionObserver(function (es) {
+      var e = es[es.length - 1];
+      if (!e.isIntersecting) { run++; done = false; draw(0); }
+      else if (!done && (e.intersectionRatio > .5 || e.intersectionRect.height > window.innerHeight * .45)) play();
+    }, { threshold: [0, .1, .2, .3, .4, .5, .6, .7, .8] }).observe(box);
   })();
   /* before and after: moves with the scroll until somebody takes hold of it */
   (function () {
